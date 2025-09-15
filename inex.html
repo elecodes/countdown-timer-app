@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Count Down</title>
+</head>
+
+<body>
+  <div class="container">
+    <label for="targetDateInput">Target Date:</label>
+    <input type="date" id="targetDateInput" />
+    <label for="targetTimeInput">Target Time</label>
+    <input type="time" id="targetTimeInput" />
+    <button id="startBtn">Start</button>
+    <button id="resetBtn">Reset</button>
+    <div id="count-down">
+      <span id="days"></span> Days
+      <span id="hours"></span> Hours
+      <span id="minutes"></span> Minutes
+      <span id="seconds"></span> Seconds
+    </div>
+    <p>Target DateTime: <span id="date"></span></p>
+  </div>
+  <script src="main.js"></script>
+</body>
+
+</html>
